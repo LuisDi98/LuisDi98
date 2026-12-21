@@ -1,50 +1,41 @@
-<p align="center">
-  <img src="https://media.giphy.com/media/836HiJc7pgzy8iNXCn/giphy.gif" alt="Neon welcome animation" width="200"/>
-</p>
-
-<h2 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&pause=700&color=FF4500&center=true&width=650&lines=Fullstack+AI+Engineer+🚀;Machine+Learning+Innovator+🤖;Blockchain+Developer+🔗;Open-Source+Contributor+💡" alt="Dynamic Typing Animation" />
-</h2>
-
-## 🌟 About Me
-
-Hey there! I'm **Luis Diego**, a **Fullstack AI & Blockchain Engineer** passionate about building intelligent, decentralized, and scalable solutions. I thrive in the intersection of **Machine Learning**, **Web3**, **Cloud Technologies**, and **Fullstack Development**.
-
-- 🧠 Exploring **AI-driven applications** and **MLOps**.
-- 🔗 Developing **Blockchain solutions** with **Solidity**, **Rust**, and **Ethereum L2**.
-- 🏗️ Building **Fullstack Web & AI** with **React**, **Next.js**, **Rust**, and **Python**.
-- 🚀 Contributing to **Open Source**, **AI research**, and **Decentralized Technologies**.
-
-## 🔧 Tech Stack
-
-- **Languages:** TypeScript, Python, Rust, Go, Solidity
-- **AI & ML:** PyTorch, TensorFlow, Transformers, LLMs
-- **Frontend:** React, Next.js, Tailwind, GraphQL
-- **Backend & Cloud:** Node.js, FastAPI, Docker, Kubernetes, AWS
-- **Databases:** PostgreSQL, MongoDB, Redis, Neo4j
-- **Blockchain & Web3:** Solidity, Hardhat, Foundry, Web3.js, Ethers.js, Smart Contracts, NFTs, IPFS
-
-## 🚀 Featured Projects
-
-### 🏆 [**AI-Transcriptor-Benchmarking**](https://github.com/LuisDi98/Audio_a_Lesco)
-Evaluating AI models for **speech-to-text transcription** using OpenAI & Meta models.
-
-### 🌍 [**Carbonable Indexer**](https://github.com/LuisDi98/carbonable-indexer)
-Blockchain-powered **carbon tracking & ESG reporting** with AI & satellite monitoring.
-
-## 📊 GitHub Stats
+<h1 align="center">Hola, soy Luis Diego 👋</h1>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=LuisDi98&theme=radical&hide_border=true" />
-  
-  
+  Ingeniero fullstack en Costa Rica y fundador de <a href="https://forkode.vercel.app"><b>ForKode</b></a>, un estudio con foco en UI/UX.<br/>
+  Diseño interfaces claras y las llevo a producción, de la interfaz a la base de datos.
 </p>
 
-## 🌐 Connect With Me
+<p align="center">
+  <a href="https://forkode.vercel.app"><b>Portafolio</b></a> ·
+  <a href="https://www.linkedin.com/in/luisdi98">LinkedIn</a> ·
+  <a href="https://github.com/Forkode-team">ForKode en GitHub</a> ·
+  <a href="mailto:forkodecr@gmail.com">forkodecr@gmail.com</a>
+</p>
 
-- **Twitter:** [@LordGrapha](https://x.com/LordGrapha)
-- **LinkedIn:** [Luis Diego](https://www.linkedin.com/in/luis-diego-mora-aguilar-741741145)
-- **Website:** [YourWebsite](https://yourwebsite.com)
+---
 
-> *"The best way to predict the future is to create it."* – **Abraham Lincoln**
+## 🚀 Demos en vivo
 
+| Proyecto | Qué es | Demo | Stack |
+|---|---|---|---|
+| **AutoSupplyTech** | Rutas de reparto con un GPS animado, clientes y hojas de picking para una distribuidora ficticia | [Ver demo](https://autosupplytech.vercel.app) · [Código](https://github.com/LuisDi98/autosupplytech) | Next.js, TypeScript, Leaflet, anime.js |
+| **Votómetro CR 2026** | Quiz que compara tus opiniones con los planes de gobierno de 20 partidos | [Ver demo](https://ticometro-cr.vercel.app) · [Código](https://github.com/LuisDi98/ticometro_cr) | Next.js, Tailwind, Zustand, Recharts |
+| **Diabetes Care** | Panel de diabetes tipo 1 con tiempo en rango, mapa de 30 días y un recorrido animado por cada día | [Ver demo](https://diabetescare-forkode.vercel.app) · [Código](https://github.com/LuisDi98/diabetes_care) | Next.js, TypeScript, anime.js, PDF.js |
+| **Configurador de vivienda** | Personalizar una casa nueva, de los acabados al contrato, desde el navegador | [Ver demo](https://lumen-residencial.vercel.app) | Next.js, Prisma, MySQL, Chakra UI |
+
+Más proyectos, con su contexto y su código, en **[forkode.vercel.app/projects](https://forkode.vercel.app/projects)**.
+
+## 🔧 Stack
+
+- **Lenguajes:** TypeScript, Python, Rust, Go, Solidity
+- **Frontend:** React, Next.js, Tailwind CSS, anime.js
+- **Backend y nube:** Node.js, FastAPI, Prisma, Docker, AWS, Vercel
+- **Bases de datos:** PostgreSQL, MySQL, MongoDB, Redis
+- **Web3:** Solidity, Hardhat, Foundry, Ethers.js
+- **IA y datos:** PyTorch, Transformers, LLMs
+
+## 🤝 Trabajemos juntos
+
+¿Tenés un producto, un dashboard o una app en mente? Escribime a **forkodecr@gmail.com** o mirá el trabajo de ForKode en **[forkode.vercel.app](https://forkode.vercel.app)**.
+
+<sub>English: Fullstack engineer from Costa Rica and founder of ForKode, a UI/UX-focused studio. Live demos above; more at forkode.vercel.app.</sub>
